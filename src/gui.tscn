@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://dp4eifdvde6du"]
+
+[ext_resource type="Script" uid="uid://duucqj1yem0kv" path="res://src/gui.gd" id="1_xjraw"]
+
+[node name="GUI" type="CanvasLayer" unique_id=1924622555]
+script = ExtResource("1_xjraw")
+metadata/_custom_type_script = "uid://duucqj1yem0kv"
+
+[node name="BackgroundPanel" type="Panel" parent="." unique_id=1967111697]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MainText" type="RichTextLabel" parent="BackgroundPanel" unique_id=852895610]
+custom_minimum_size = Vector2(768, 256)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -0.5
+offset_top = -128.0
+offset_right = 0.5
+offset_bottom = 128.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "sample text"
+horizontal_alignment = 3
+justification_flags = 35
