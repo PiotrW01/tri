@@ -2,8 +2,9 @@
 
 [ext_resource type="Script" uid="uid://duucqj1yem0kv" path="res://src/gui.gd" id="1_xjraw"]
 
-[node name="GUI" type="CanvasLayer" unique_id=1924622555]
+[node name="GUI" type="CanvasLayer" unique_id=1924622555 node_paths=PackedStringArray("main_text")]
 script = ExtResource("1_xjraw")
+main_text = NodePath("BackgroundPanel/MainText")
 metadata/_custom_type_script = "uid://duucqj1yem0kv"
 
 [node name="BackgroundPanel" type="Panel" parent="." unique_id=1967111697]
@@ -28,5 +29,5 @@ offset_bottom = 128.0
 grow_horizontal = 2
 grow_vertical = 2
 text = "sample text"
-horizontal_alignment = 3
+horizontal_alignment = 1
 justification_flags = 35
